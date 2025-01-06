@@ -56,30 +56,37 @@ node ./caporalCli.js get-slots B101
 
 **For a given timeslot, gets all available classrooms for this week**
 
-This command requires 2 arguments : a file path to search in, and a timeslot given in this form `DAY HH:MM`.
+This command requires 2 arguments : a file path to search in, and a timeslot given as `DAY HH:MM`.
 
 ```bash
 node ./caporalCli.js get-free-classrooms sample.cru J 12:00
 ```
 
 ### EF4
-**Générer un fichier ICS pour une période donnée** : Cette fonctionnalité permet de générer un fichier ICS (au format RFC 5545) contenant tous les enseignements auxquels vous participez pendant une période définie. Utilisez la commande suivante :
 
+**For given period, creates a ICS file to be used as a timetable**
+
+This command requires at least 3 arguments : A start date as YYYY-MM-DD, an end date as YYYY-MM-DD, and between 1 and 6 course id.
+You can also provide a valid file path to create the file in. The file will be created in the current directory if no file path is provided.
+ 
 ```bash
 node ./caporalCli.js get-calendar 2024-12-06 2024-12-20 +NF16 +GL02 +PO03
 ```
 
-Le fichier sera sauvegardé dans le dossier `Downloads`.
-
 ### EF5
-**Visualiser le taux d'occupation des salles** : Vous pouvez générer une visualisation graphique du taux d'occupation des salles ainsi qu'un classement basé sur leur capacité. Pour cela, utilisez cette commande :
+**For a given file, displays a list of calssrooms ranked by occupancy and generates a visualization of the classrooms occupancy rate** 
+
+This command requires 1 arguments : a file path to get classrooms from.
 
 ```bash
 node ./caporalCli.js generate-occupancy sample.cru
 ```
 
 ### EF6
-**Générer un classement des salles par capacité d'accueil** : Cette commande produit un tableau classant les salles selon leur capacité d'accueil, accompagné d'un graphique. Exemple :
+
+**For a given file, displays a list of classrooms ranked by capacity and generates a visualization of the classrooms capacity** 
+
+This command requires 1 arguments : a file path to get classrooms from.
 
 ```bash
 node ./caporalCli.js rank-classrooms sample.cru
