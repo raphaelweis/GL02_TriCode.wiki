@@ -67,6 +67,7 @@ node ./caporalCli.js get-free-classrooms sample.cru J 12:00
 **For given period, creates a ICS file to be used as a timetable**
 
 This command requires at least 3 arguments : A start date as YYYY-MM-DD, an end date as YYYY-MM-DD, and between 1 and 6 course id.
+
 You can also provide a valid file path to create the file in. The file will be created in the current directory if no file path is provided.
  
 ```bash
