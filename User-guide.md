@@ -2,10 +2,10 @@
 
 Welcome to the GL02_TriCode wiki!
 
-## Installation requirement
+## Installation and requirement
 
 - Recent LTS version of Node.js
-- Package management tool npm
+- npm package management tool 
 
 Before using this software, you must install all dependencies using the following command: 
 
@@ -17,3 +17,6 @@ You can then access the software documentation with:
 ```bash
 node main.cjs --help
 ```
+
+## Software use
+
