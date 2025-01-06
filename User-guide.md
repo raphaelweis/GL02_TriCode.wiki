@@ -1,6 +1,6 @@
 # GL02_TriCode
 
-Welcome to the GL02_TriCode wiki!
+Welcome to the GL02_TriCode user guide!
 
 ## Installation and requirement
 
