@@ -15,7 +15,7 @@ npm install
 
 You can then access the software documentation with:
 ```bash
-node main.cjs --help
+node ./caporalCli.js --help
 ```
 
 ## Software use
