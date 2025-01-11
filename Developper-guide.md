@@ -28,7 +28,10 @@ This method allows adding timesolts to a course. A timeslot is defined by its ty
 
 ### Perspectives
 
-
+At this time, there are several things to work on in this projetc:
+- Generalizing the use of the recursive function to access data. This can be used in almost every command of the `caporalCli.js` file.
+- Checking that the provided data is in a CRU format. For now, the extension `.cru` is enough for a file to be parsed.
+- Writing functions for reccurent actions on data. This will make the code more readable and more easy to refactorize.
 
 ### How to collaborate
 
