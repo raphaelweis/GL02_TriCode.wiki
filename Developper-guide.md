@@ -1,13 +1,13 @@
-Welcome to the GL02_TriCode developper guide!
+**Welcome to the GL02_TriCode developper guide!**
 
 ## Table of Contents
 
 1. [Project Organization](#project-organization)
-2. [Overview](#overview)
-3. [Detailed Explanation](#detailed-explanation)
-4. [Maintenance Process](#maintenance-process)
-5. [Perspectives](#perspectives)
-6. [How to Collaborate](#how-to-collaborate)
+   - [Overview](#overview)
+   - [Detailed Explanation](#detailed-explanation)
+2. [Maintenance Process](#maintenance-process)
+   - [Perspectives](#perspectives)
+   - [How to Collaborate](#how-to-collaborate)
 
 ## Project organization
 
